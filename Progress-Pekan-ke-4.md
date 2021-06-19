@@ -1,0 +1,2 @@
+Welcome back, minna!
+Pada progress minggu ke-4 ini saya kesulitan dalam push ke github, padahal sudah mencoba berulang kali. Setelah saya mencoba lagi, tidak error, namun pada laman github tidak ada perubahan.
