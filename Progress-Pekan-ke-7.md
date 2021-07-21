@@ -1,0 +1,1 @@
+Pada pekan ke-7, saya masih mencoba untuk melakukan penguploadan file ke repository dan membuat repository baru dan barulah berhasil menampilkan hasil deploy aplikasi website yang saya buat.
