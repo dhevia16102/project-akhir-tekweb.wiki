@@ -1,0 +1,1 @@
+Pada pekan ke-6 saya memperbaiki kode program dan penguploadan ke github agar dapat menampilkan hasil deploy aplikasi website yang saya buat.
