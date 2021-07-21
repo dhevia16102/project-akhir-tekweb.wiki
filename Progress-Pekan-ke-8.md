@@ -1,0 +1,1 @@
+Pada pekan ke-8 saya menambahkan isi fitur pada aplikasi website saya seperti macam-macam wisata, berita lokal, dan dukungan, serta menambahkan form login namun belum dapat terpakai.
